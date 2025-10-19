@@ -1,0 +1,15 @@
+{
+  "name": "ai-data-cleaner-analyzer",
+  "version": "1.0.0",
+  "description": "AI-Based Data Cleaner and Analyzer with React, Node.js, and Python",
+  "scripts": {
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server/node-server && npm run dev",
+    "dev:python": "cd server/python-service && python run.py",
+    "install:all": "npm install && cd client && npm install && cd ../server/node-server && npm install",
+    "build:client": "cd client && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
